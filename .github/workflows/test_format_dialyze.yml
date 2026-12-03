@@ -6,6 +6,9 @@ on:
   pull_request:
     branches: [ main, release/** ]
 
+permissions:
+  contents: read  # Check out the repository and its submodules
+
 jobs:
   build:
 

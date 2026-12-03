@@ -5,6 +5,9 @@ on:
     tags:
       - "*"
 
+permissions:
+  contents: read  # Check out the repository; publishing to hex.pm uses HEX_API_KEY
+
 jobs:
   publish:
     runs-on: ubuntu-latest
