@@ -25,7 +25,7 @@ jobs:
             version-file: .tool-versions
             version-type: strict
             lint: true
-          # The minimum versions mix.exs supports (`elixir: "~> 1.12"`), also used to publish to Hex.
+          # The minimum versions mix.exs supports (`elixir: "~> 1.12"`).
           - name: Elixir 1.12
             runs-on: ubuntu-24.04 # The newest runner with builds of OTP 24
             elixir: "1.12"
