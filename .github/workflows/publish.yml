@@ -6,17 +6,31 @@ on:
       - "v*"
 
 permissions:
-  contents: read  # Check out the repository; publishing to hex.pm uses HEX_API_KEY
+  contents: read
 
 jobs:
   publish:
     runs-on: ubuntu-latest
+    # Hex's workload identity for flagsmith_engine names this environment
     environment: hex
+    permissions:
+      contents: read
+      id-token: write # Hex trusted publishing: mix hex.publish exchanges the OIDC token
     steps:
       - name: Check out
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+
+      # Trusted publishing needs Hex 2.6+ on OTP 27+
+      - name: Set up Elixir
+        uses: erlef/setup-beam@54075bcc5e249e4758d363f27d099f55d843f124 # v1.24.1
+        with:
+          otp-version: "27"
+          elixir-version: "1.17"
+
+      - name: Install dependencies
+        run: mix deps.get
 
       - name: Publish package to hex.pm
-        uses: ./.github/actions/publish-hex
-        env:
-          HEX_API_KEY: ${{ secrets.HEX_API_KEY }}
+        run: mix hex.publish --yes
