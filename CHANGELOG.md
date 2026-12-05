@@ -1,5 +1,21 @@
 # Changelog
 
+## [2.7.3](https://github.com/Flagsmith/flagsmith-elixir-client/compare/v2.7.2...v2.7.3) (2026-12-05)
+
+
+### CI
+
+* Keep workflows working with a read-only default GITHUB_TOKEN ([#91](https://github.com/Flagsmith/flagsmith-elixir-client/issues/91)) ([c9a7c02](https://github.com/Flagsmith/flagsmith-elixir-client/commit/c9a7c0296bb29c325447eb87487b1035e84e594c))
+* Publish from a protected environment and pin actions ([#92](https://github.com/Flagsmith/flagsmith-elixir-client/issues/92)) ([bc4fe40](https://github.com/Flagsmith/flagsmith-elixir-client/commit/bc4fe40a1f8f62a10aec9e7b461c42800521f3d4))
+* Publish to Hex with trusted publishing instead of HEX_API_KEY ([#93](https://github.com/Flagsmith/flagsmith-elixir-client/issues/93)) ([2db8a9c](https://github.com/Flagsmith/flagsmith-elixir-client/commit/2db8a9c516109aedd310e35a8f4477e2d993cb78))
+* Update sdk-spec to v0.10.1 ([#94](https://github.com/Flagsmith/flagsmith-elixir-client/issues/94)) ([84bbffe](https://github.com/Flagsmith/flagsmith-elixir-client/commit/84bbffec8821e3f042671c950cc64085c2887b7b))
+
+
+### Other
+
+* remove release-please workflow ([#84](https://github.com/Flagsmith/flagsmith-elixir-client/issues/84)) ([740a8ad](https://github.com/Flagsmith/flagsmith-elixir-client/commit/740a8ade88e7c2e02ee9858df250b3b74cbfcfa7))
+* Use the shared Renovate preset ([#86](https://github.com/Flagsmith/flagsmith-elixir-client/issues/86)) ([ac9d6a7](https://github.com/Flagsmith/flagsmith-elixir-client/commit/ac9d6a7fe2771fa966dccbf6e6a534e133ccb9ec))
+
 ## [2.7.2](https://github.com/Flagsmith/flagsmith-elixir-client/compare/v2.7.1...v2.7.2) (2026-11-23)
 
 
